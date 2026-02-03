@@ -83,3 +83,7 @@ touch index.js
 touch .gitignore
 l
 ls --color=auto
+__vsc_prompt_cmd_original
+ls --color=auto -l
+--help
+ls --color=auto --help
