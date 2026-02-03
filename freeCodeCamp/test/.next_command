@@ -205,3 +205,35 @@ rm background.jpg
 cd ..
 rmdir images/
 ls --color=auto
+cd ./client/assets/
+mkdir icons
+cd ..//
+cd ../..
+ls --color=auto
+cd website/
+ls --color=auto
+find
+mkdir icons ./client/assets/
+cd ./client/assets/
+ls --color=auto
+rmdir icons/
+ls --color=auto
+cd ..
+cd ..
+cd ./client/assets/
+cd ..
+mkdir icons ./client/assets/
+cd ..
+mkdir icons ./client/assets/
+find
+cd client/
+ls --color=auto
+rmdir icons/
+ls --color=auto
+cd ..
+mkdir icons ./client/assets/
+ls --color=auto
+rmdir icons
+ls --color=auto
+mkdir -p client/assets/icons
+mkdir client/assets/icons
