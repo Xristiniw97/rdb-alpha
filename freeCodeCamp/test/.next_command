@@ -255,3 +255,11 @@ touch client/assets/fonts/lato-bold.ttf
 touch client/assets/fonts/lato-light.ttf
 find client/assets/fonts/
 find
+rm ./fonts/roboto.woff
+rm ./fonts/menlo.otf
+rm ./fonts/lato.ttf
+ls --color=auto ./fonts/
+rmdir ./fonts/
+rm --hemp
+rm --hrlp
+rm --help
