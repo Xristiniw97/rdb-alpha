@@ -237,3 +237,5 @@ rmdir icons
 ls --color=auto
 mkdir -p client/assets/icons
 mkdir client/assets/icons
+ls --color=auto
+mv CodeAlly.svg ./client/assets/icons/
