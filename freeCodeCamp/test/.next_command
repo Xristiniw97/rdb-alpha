@@ -87,3 +87,5 @@ __vsc_prompt_cmd_original
 ls --color=auto -l
 --help
 ls --color=auto --help
+clear
+ls --color=auto -a
