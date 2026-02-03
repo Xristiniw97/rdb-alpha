@@ -202,3 +202,5 @@ find
 rmdir images/
 cd images/
 rm background.jpg
+cd ..
+rmdir images/
