@@ -263,3 +263,4 @@ rmdir ./fonts/
 rm --hemp
 rm --hrlp
 rm --help
+rm -r ./fonts
