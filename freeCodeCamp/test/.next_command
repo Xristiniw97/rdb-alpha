@@ -162,3 +162,18 @@ mv header.png ..
 ls --color=auto
 cd ..
 ls --color=auto
+find
+find client/assets/images/
+mv footer.jpg client/assets/images/
+mv header.png client/assets/images/
+ls --color=auto
+find --name header.png
+ls --color=auto
+find --name client/assets/images/
+cd client/assets/images
+find
+find -name images
+cd ..
+cd ..
+cd ..
+find -name images
